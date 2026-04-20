@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Gender & Sexuality Laws | Philippines Legal Framework</title>
+  <meta name="description" content="Authoritative resource on Philippine laws protecting gender rights and sexual orientation: SOGIE Bill, Anti-VAWC Act, Magna Carta of Women, and related policies.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, sans-serif;
+      background: #f8fafc;
+      color: #0f172a;
+      line-height: 1.5;
+      scroll-behavior: smooth;
+    }
+
+    /* modern container */
+    .container {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 0 2rem;
+    }
+
+    /* header & hero */
+    .site-header {
+      background: linear-gradient(135deg, #0b2b3b 0%, #1a4a5f 100%);
+      color: white;
+      padding: 2rem 0 3rem 0;
+      border-bottom: 4px solid #e9b35f;
+    }
+
+    .header-content {
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+    }
+
+    .badge {
+      background: rgba(255,255,240,0.15);
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      backdrop-filter: blur(2px);
+      padding: 0.3rem 1rem;
+      border-radius: 40px;
+      font-size: 0.85rem;
+      font-weight: 500;
+      letter-spacing: 0.3px;
+      width: fit-content;
+      border: 0.5px solid rgba(255,215,150,0.5);
+    }
+
+    h1 {
+      font-size: 2.8rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      line-height: 1.2;
+      margin-top: 0.5rem;
+    }
+
+    .hero-sub {
+      font-size: 1.2rem;
+      font-weight: 400;
+      color: #e2e8f0;
+      max-width: 750px;
+      margin-top: 0.5rem;
+    }
+
+    /* main layout */
+    main {
+      padding: 3rem 0 4rem;
+    }
+
+    .intro-card {
+      background: white;
+      border-radius: 28px;
+      box-shadow: 0 12px 30px rgba(0,0,0,0.05);
+      padding: 2rem 2rem 1.8rem;
+      margin-bottom: 2.8rem;
+      border: 1px solid #eef2f6;
+    }
+
+    .intro-text {
+      font-size: 1.08rem;
+      color: #1e293b;
+      max-width: 90%;
+    }
+
+    .highlight {
+      background: #fef9e6;
+      border-left: 4px solid #e9b35f;
+      padding: 1rem 1.5rem;
+      border-radius: 16px;
+      margin-top: 1.5rem;
+      font-weight: 500;
+    }
+
+    /* grid layout for laws */
+    .laws-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+      gap: 2rem;
+      margin: 2rem 0 3rem;
+    }
+
+    .law-card {
+      background: white;
+      border-radius: 24px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.03);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+      overflow: hidden;
+      border: 1px solid #e9edf2;
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+    }
+
+    .law-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 20px 30px -12px rgba(0, 0, 0, 0.12);
+      border-color: #cddfe7;
+    }
+
+    .card-header {
+      background: #fefcf5;
+      padding: 1.5rem 1.5rem 1rem;
+      border-bottom: 2px solid #f0e5cf;
+    }
+
+    .card-header h2 {
+      font-size: 1.65rem;
+      font-weight: 600;
+      letter-spacing: -0.3px;
+      color: #0c4e6e;
+    }
+
+    .card-tag {
+      display: inline-block;
+      background: #e9ecef;
+      font-size: 0.7rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      padding: 0.2rem 0.7rem;
+      border-radius: 30px;
+      color: #2c5a74;
+      margin-top: 0.6rem;
+    }
+
+    .card-body {
+      padding: 1.5rem;
+      flex: 1;
+    }
+
+    .card-body p {
+      margin-bottom: 1rem;
+      color: #2d3a4b;
+    }
+
+    .card-body ul {
+      margin: 0.8rem 0 0 1.2rem;
+      color: #2c3e4e;
+    }
+
+    .card-body li {
+      margin: 0.5rem 0;
+    }
+
+    .status-badge {
+      display: inline-flex;
+      align-items: center;
+      background: #e6f4ea;
+      color: #1f7840;
+      font-weight: 600;
+      font-size: 0.75rem;
+      padding: 0.2rem 0.8rem;
+      border-radius: 30px;
+      gap: 6px;
+    }
+
+    .status-pending {
+      background: #fff0e0;
+      color: #b45f1b;
+    }
+
+    hr {
+      margin: 1rem 0;
+      border: none;
+      border-top: 1px solid #e2e8f0;
+    }
+
+    .section-title {
+      font-size: 1.9rem;
+      font-weight: 700;
+      margin-top: 1rem;
+      margin-bottom: 0.5rem;
+      letter-spacing: -0.3px;
+      color: #0b2b3b;
+      border-left: 5px solid #e9b35f;
+      padding-left: 1rem;
+    }
+
+    .resources {
+      background: #ffffffdd;
+      border-radius: 28px;
+      background: white;
+      margin-top: 2rem;
+      padding: 1.8rem 2rem;
+      border: 1px solid #eef2f6;
+    }
+
+    .resources-flex {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.5rem;
+      justify-content: space-between;
+      align-items: start;
+    }
+
+    .resource-col {
+      flex: 1;
+      min-width: 200px;
+    }
+
+    .resource-col h3 {
+      font-weight: 600;
+      margin-bottom: 0.8rem;
+      color: #1e4a6e;
+    }
+
+    .resource-col ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    .resource-col li {
+      margin: 0.6rem 0;
+    }
+
+    .resource-col a {
+      text-decoration: none;
+      color: #2c6e9e;
+      font-weight: 500;
+      transition: color 0.2s;
+    }
+
+    .resource-col a:hover {
+      color: #d97706;
+      text-decoration: underline;
+    }
+
+    footer {
+      background: #0f172a;
+      color: #cbd5e1;
+      padding: 2rem 0;
+      font-size: 0.9rem;
+      border-top: 1px solid #1e2a3e;
+    }
+
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    @media (max-width: 720px) {
+      .container {
+        padding: 0 1.25rem;
+      }
+      h1 {
+        font-size: 2rem;
+      }
+      .intro-text {
+        max-width: 100%;
+      }
+      .laws-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-content">
+      <div class="badge">
+        <span>⚖️ Republic of the Philippines</span>
+      </div>
+      <h1>Gender & Sexuality Laws<br>in the Philippines</h1>
+      <div class="hero-sub">
+        A professional legal overview of key statutes, protections, and pending legislation addressing gender equality, sexual orientation, gender identity, and expression (SOGIE).
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <!-- intro section -->
+      <div class="intro-card">
+        <p class="intro-text">
+          <strong>Legal framework overview:</strong> The Philippines has made significant strides in promoting gender equality and protecting women's rights, yet comprehensive national legislation explicitly prohibiting discrimination on the basis of SOGIE (Sexual Orientation, Gender Identity, and Expression) remains pending. Several landmark laws, executive orders, and local ordinances provide substantial protection, while the proposed <strong>SOGIE Equality Bill</strong> continues to advance in Congress. Below is a concise, authoritative digest of key statutes and policies.
+        </p>
+        <div class="highlight">
+          📜 <strong>Core constitutional principle:</strong> Article II, Section 11 of the 1987 Philippine Constitution declares that "The State values the dignity of every human person and guarantees full respect for human rights." The Supreme Court has increasingly applied gender‑fair interpretations.
+        </div>
+      </div>
+
+      <!-- main laws grid -->
+      <div>
+        <h2 class="section-title">📌 Key National Laws & Policies</h2>
+        <div class="laws-grid">
+          
+          <!-- Card 1: Magna Carta of Women -->
+          <div class="law-card">
+            <div class="card-header">
+              <h2>Magna Carta of Women</h2>
+              <div class="card-tag">Republic Act No. 9710 (2009)</div>
+            </div>
+            <div class="card-body">
+              <p><strong>Comprehensive human rights law</strong> for women, addressing discrimination in political, economic, social, and cultural spheres. Mandates gender‑responsive governance, protects women in marginalized sectors, and establishes mechanisms for complaint and redress.</p>
+              <ul>
+                <li>Prohibits discrimination against women, including on grounds of marital status, pregnancy, and gender stereotypes.</li>
+                <li>Requires government agencies to adopt Gender and Development (GAD) budgets (at least 5%).</li>
+              </ul>
+              <div><span class="status-badge">✅ Enacted & enforced</span></div>
+            </div>
+          </div>
+
+          <!-- Card 2: Anti-VAWC Act -->
+          <div class="law-card">
+            <div class="card-header">
+              <h2>Anti-Violence Against Women and Their Children Act</h2>
+              <div class="card-tag">RA 9262 (2004)</div>
+            </div>
+            <div class="card-body">
+              <p>Protects women and children from physical, sexual, psychological, and economic abuse within intimate relationships. Covers marital, dating, or common‑law partnerships, including same‑sex relationships under certain judicial interpretations. Provides protection orders and criminal penalties.</p>
+              <ul>
+                <li>Landmark law addressing domestic violence irrespective of sexual orientation of the survivor.</li>
+                <li>Includes psychological violence — crucial for LGBTQ+ victims in intimate settings.</li>
+              </ul>
+              <div><span class="status-badge">✅ Active & widely used</span></div>
+            </div>
+          </div>
+
+          <!-- Card 3: Safe Spaces Act (Bawal Bastos Law) -->
+          <div class="law-card">
+            <div class="card-header">
+              <h2>Safe Spaces Act</h2>
+              <div class="card-tag">RA 11313 (2019)</div>
+            </div>
+            <div class="card-body">
+              <p>Addresses gender‑based sexual harassment in streets, public spaces, online, workplaces, and educational institutions. Explicitly covers harassment on the basis of sexual orientation, gender identity, and expression (SOGIE).</p>
+              <ul>
+                <li>Penalizes catcalling, wolf-whistling, unwanted sexual remarks, and gender‑based slurs.</li>
+                <li>Requires establishments to adopt anti‑harassment protocols and display Safe Spaces notices.</li>
+              </ul>
+              <div><span class="status-badge">✅ Enforced since 2020</span></div>
+            </div>
+          </div>
+
+          <!-- Card 4: SOGIE Equality Bill (pending) -->
+          <div class="law-card">
+            <div class="card-header">
+              <h2>SOGIE Equality Bill</h2>
+              <div class="card-tag">House Bill / Senate Bill (19th Congress)</div>
+            </div>
+            <div class="card-body">
+              <p><strong>The most awaited comprehensive anti‑discrimination legislation</strong> prohibiting discrimination based on SOGIE in employment, education, healthcare, housing, public accommodation, and more. Passed on third reading in the House of Representatives; pending Senate deliberation.</p>
+              <ul>
+                <li>Covers misgendering, denial of services, hate speech, and unjust dismissal based on SOGIE.</li>
+                <li>Would establish penalties and create a Commission on Human Rights monitoring mechanism.</li>
+              </ul>
+              <div><span class="status-badge status-pending">⏳ Pending enactment (as of 2025)</span></div>
+            </div>
+          </div>
+
+          <!-- Card 5: Anti-Child Marriage Law -->
+          <div class="law-card">
+            <div class="card-header">
+              <h2>Anti-Child Marriage Law</h2>
+              <div class="card-tag">RA 11596 (2021)</div>
+            </div>
+            <div class="card-body">
+              <p>While primarily focused on child protection, the law has major gender dimensions — criminalizes child marriage and recognizes the harmful gender norms that perpetuate the practice. Contributes to eliminating forced and coerced unions, protecting adolescent girls and LGBTQ+ youth from early marriage.</p>
+              <div><span class="status-badge">✅ In force</span></div>
+            </div>
+          </div>
+
+          <!-- Card 6: Labor Code & CSC issuances -->
+          <div class="law-card">
+            <div class="card-header">
+              <h2>Civil Service & Labor Protections</h2>
+              <div class="card-tag">CSC Resolution No. 2100782 & DOLE Orders</div>
+            </div>
+            <div class="card-body">
+              <p>The Civil Service Commission (CSC) prohibits discrimination on the basis of sexual orientation and gender identity in government employment. The Department of Labor and Employment (DOLE) enforces gender‑fair policies and has issued guidelines against workplace discrimination based on SOGIE for private sector entities.</p>
+              <ul>
+                <li>2021 CSC Resolution: expands equal opportunity principle to include SOGIE.</li>
+                <li>DOLE Department Order No. 170 (2022) – strengthens anti‑sexual harassment and inclusive workplace rules.</li>
+              </ul>
+              <div><span class="status-badge">✅ Administrative policies active</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Local ordinances & additional context -->
+      <div style="margin: 2rem 0 1rem;">
+        <h2 class="section-title">🏛️ Local Ordinances & SOGIE Equality</h2>
+        <div style="background: #f9fafc; border-radius: 24px; padding: 1.5rem 2rem; border: 1px solid #e4e9f0; margin-top: 0.5rem;">
+          <p style="margin-bottom: 1rem;">In the absence of a national SOGIE anti‑discrimination law, many local government units (LGUs) have enacted groundbreaking ordinances protecting LGBTQ+ rights. Notable examples include:</p>
+          <div style="display: flex; flex-wrap: wrap; gap: 1.2rem; justify-content: space-between;">
+            <div style="flex:1; min-width: 180px;"><strong>📍 Quezon City</strong><br>Gender Fair Ordinance (2014) – first in Metro Manila, prohibits SOGIE‑based discrimination.</div>
+            <div style="flex:1; min-width: 180px;"><strong>📍 Cebu City</strong><br>Anti-Discrimination Ordinance (2016) – covers SOGIE, disability, ethnicity.</div>
+            <div style="flex:1; min-width: 180px;"><strong>📍 Davao City</strong><br>Comprehensive Anti-Discrimination Ordinance (2013) – includes sexual orientation, gender identity.</div>
+            <div style="flex:1; min-width: 180px;"><strong>📍 Iloilo City</strong><br>Anti-Discrimination Ordinance (2018) – protects LGBTQ+ individuals in employment, services, and education.</div>
+          </div>
+          <hr style="margin: 1.2rem 0 0.5rem;">
+          <p style="font-size: 0.9rem; color: #475569; margin-top: 1rem;">💡 <strong>Note:</strong> Over 30 cities and municipalities across the Philippines have passed local SOGIE ordinances, creating a patchwork of protections and demonstrating growing legislative consensus.</p>
+        </div>
+      </div>
+
+      <!-- Judicial precedents & international commitments -->
+      <div class="resources">
+        <h2 style="font-size: 1.5rem; font-weight: 600; margin-bottom: 1rem;">⚖️ Judicial Guidance & International Human Rights Framework</h2>
+        <div style="display: flex; flex-wrap: wrap; gap: 1.8rem;">
+          <div style="flex: 1.5;">
+            <p>The Philippine Supreme Court has progressively recognized gender‑based protections in landmark rulings:</p>
+            <ul style="margin-top: 0.75rem; margin-left: 1.2rem;">
+              <li><strong>Ang Ladlad LGBT Party v. COMELEC (2010)</strong> – affirmed the right of LGBTQ+ groups to political participation, striking down discriminatory denial of party-list accreditation.</li>
+              <li><strong>Falcis III v. Civil Registrar General (2019)</strong> – while dismissing the petition for same-sex marriage on procedural grounds, the Court acknowledged that the Constitution does not expressly prohibit same-sex unions and emphasized due process and equal protection arguments remain viable.</li>
+              <li><strong>Silverio v. Republic (2007)</strong> – addressed gender recognition post-sex reassignment surgery, emphasizing that while no explicit statute exists, respect for human dignity must guide legislation.</li>
+            </ul>
+          </div>
+          <div style="flex: 1;">
+            <p><strong>International commitments:</strong> The Philippines ratified the <strong>CEDAW</strong> (Convention on the Elimination of All Forms of Discrimination against Women) and the <strong>Yogyakarta Principles</strong> have been cited as soft-law standards. The country also supports the UN LGBTI Core Group resolutions.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- additional resources & contact -->
+      <div class="resources" style="margin-top: 1.5rem;">
+        <div class="resources-flex">
+          <div class="resource-col">
+            <h3>📚 Official References</h3>
+            <ul>
+              <li><a href="#" target="_blank">RA 9710 – Magna Carta of Women (full text)</a></li>
+              <li><a href="#" target="_blank">RA 9262 – Anti-VAWC Act</a></li>
+              <li><a href="#" target="_blank">RA 11313 – Safe Spaces Act</a></li>
+              <li><a href="#" target="_blank">House Bill No. 4982 (SOGIE Equality Bill status)</a></li>
+            </ul>
+          </div>
+          <div class="resource-col">
+            <h3>🏛️ Government Agencies</h3>
+            <ul>
+              <li><a href="#">Philippine Commission on Women (PCW)</a></li>
+              <li><a href="#">Commission on Human Rights – Gender & SOGIE Desk</a></li>
+              <li><a href="#">Civil Service Commission – GAD Office</a></li>
+            </ul>
+          </div>
+          <div class="resource-col">
+            <h3>📢 Support & Advocacy</h3>
+            <ul>
+              <li><a href="#">LGBTQ+ Philippines – Legal Assistance</a></li>
+              <li><a href="#">Gender & Development Resource Center</a></li>
+              <li><a href="#">Free Legal Aid for VAWC/SOGIE cases</a></li>
+            </ul>
+          </div>
+        </div>
+        <hr style="margin: 1.2rem 0 0.8rem;">
+        <p style="font-size: 0.85rem; color: #4b5563;"><span style="font-weight: 600;">Disclaimer:</span> This page provides a general informational summary of Philippine laws and policies regarding gender and sexuality as of 2025. It does not constitute legal advice. For specific legal concerns, consult a qualified attorney or appropriate government agency.</p>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>© 2025 — Philippine Gender & Sexuality Law Resource. Professional legal information portal.</div>
+      <div>⚖️ Advancing equality & human dignity under the 1987 Constitution</div>
+    </div>
+  </footer>
+</body>
+</html>
